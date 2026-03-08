@@ -34,14 +34,3 @@ NexChain is a next-generation, multitenant logistics platform designed specifica
    npm run dev
    ```
 5. Open `http://localhost:3000` in your browser.
-
-## Deployment (Render)
-
-This application is configured for easy deployment on [Render](https://render.com) using the included `render.yaml` blueprint.
-
-1. Push your code to GitHub/GitLab.
-2. In the Render Dashboard, click **New > Blueprint** and connect your repository.
-3. Render will automatically provision a Free Web Service.
-4. Add your `GEMINI_API_KEY` to the Environment Variables in the Render dashboard.
-
-*Note: The free tier of Render uses ephemeral storage. The SQLite database (`nexchain.db`) will be reset when the server restarts or spins down due to inactivity.*
