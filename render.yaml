@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: nexchain-app
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20.x
+      - key: GEMINI_API_KEY
+        sync: false
+    # Optional: If you upgrade to a paid plan and want persistent SQLite storage,
+    # uncomment the disk section below and update your DB path in server.ts to /data/nexchain.db
+    # disk:
+    #   name: data
+    #   mountPath: /data
+    #   sizeGB: 1
